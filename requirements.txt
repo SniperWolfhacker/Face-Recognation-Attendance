@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+pymongo
+motor
+opencv-python
+mediapipe
+insightface
+onnxruntime; sys_platform != 'darwin' or platform_machine != 'arm64'
+onnxruntime-silicon; sys_platform == 'darwin' and platform_machine == 'arm64'
+torch
+torchvision
+numpy<2
+streamlit
+requests
+pandas
+pillow
+python-multipart
+python-dotenv
+scipy
+watchdog
